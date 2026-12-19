@@ -537,7 +537,8 @@ async function main() {
   );
 
   await cp(path.join(ROOT, "assets"), path.join(OUT, "assets"), { recursive: true });
-
+  // 每次重建官网时保留暖爪小馆在 Google Play 使用的隐私与删除说明。
+  await cp(path.join(ROOT, "warm-paws-privacy.html"), path.join(OUT, "warm-paws-privacy.html"));
   const count = LOCALES.length * pageKeys.length;
   console.log(`built ${count} pages + redirect, sitemap, robots -> ${path.relative(ROOT, OUT)}`);
 }
