@@ -527,6 +527,8 @@ async function main() {
   }
 
   await writeFile(path.join(OUT, "index.html"), redirectPage(), "utf8");
+  // 每次构建都在官网根目录生成 AdMob 卖方授权记录。
+  await writeFile(path.join(OUT, "app-ads.txt"), "google.com, pub-4730967954282374, DIRECT, f08c47fec0942fa0\n", "utf8");
   await writeFile(path.join(OUT, "sitemap.xml"), sitemap(), "utf8");
   await writeFile(
     path.join(OUT, "robots.txt"),
