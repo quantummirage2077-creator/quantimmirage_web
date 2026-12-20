@@ -43,7 +43,7 @@ export const ui = {
       ["3", "覆盖平台"],
       ["12", "行业奖项"]
     ],
-    featured: { kicker: "最新作品", cta: "查看作品" },
+    featured: { kicker: "最新作品", more: "精选作品", cta: "查看作品" },
     studio: {
       kicker: "工作室",
       title: "小而稳，慢而准。",
@@ -76,7 +76,7 @@ export const ui = {
     games: {
       kicker: "作品目录",
       title: "全部作品",
-      lead: "从 2016 年的首发作品到今年的新作，按发行时间倒序排列。",
+      lead: "探索我们的游戏和正在测试的新作。",
       count: "共 {n} 款",
       meta: "共 {n} 款 · 第 {page} / {total} 页",
       prev: "上一页",
@@ -95,7 +95,7 @@ export const ui = {
     meta: {
       home: {
         title: "Quantum Mirage — 我们做让人记住的游戏",
-        desc: "Quantum Mirage 是一家独立游戏工作室，目前发行《Buzlu Meyve Sebze Karoları》与《Kedi Kafesi Sim》两款作品。"
+        desc: "探索 Quantum Mirage 的《暖爪小馆》《Buzlu Meyve Sebze Karoları》和《Kedi Kafesi Sim》。"
       },
       games: {
         title: "作品目录 — Quantum Mirage",
@@ -135,7 +135,7 @@ export const ui = {
       ["3", "Platforms"],
       ["12", "Awards"]
     ],
-    featured: { kicker: "Latest release", cta: "See the game" },
+    featured: { kicker: "Latest game", more: "Featured game", cta: "See the game" },
     studio: {
       kicker: "The studio",
       title: "Small on purpose. Slow on purpose.",
@@ -171,7 +171,7 @@ export const ui = {
     games: {
       kicker: "Catalogue",
       title: "All games",
-      lead: "From our 2016 debut to this year’s release, newest first.",
+      lead: "Explore our games and see what’s in testing.",
       count: "{n} titles",
       meta: "{n} titles · page {page} of {total}",
       prev: "Previous",
@@ -190,7 +190,7 @@ export const ui = {
     meta: {
       home: {
         title: "Quantum Mirage — games worth remembering",
-        desc: "Quantum Mirage is an independent game studio. Two titles so far: Buzlu Meyve Sebze Karoları and Kedi Kafesi Sim."
+        desc: "Explore Warm Paws: Cozy Cat Cafe Game, Buzlu Meyve Sebze Karoları and Kedi Kafesi Sim from Quantum Mirage."
       },
       games: {
         title: "Catalogue — Quantum Mirage",
@@ -230,7 +230,7 @@ export const ui = {
       ["3", "Platform"],
       ["12", "Ödül"]
     ],
-    featured: { kicker: "Son çıkış", cta: "Oyunu gör" },
+    featured: { kicker: "Yeni oyunumuz", more: "Öne çıkan oyun", cta: "Oyunu gör" },
     studio: {
       kicker: "Stüdyo",
       title: "Bilinçli olarak küçük, bilinçli olarak yavaş.",
@@ -266,7 +266,7 @@ export const ui = {
     games: {
       kicker: "Katalog",
       title: "Tüm oyunlar",
-      lead: "2016’daki ilk oyunumuzdan bu yılki çıkışa kadar, en yeniden eskiye.",
+      lead: "Oyunlarımızı ve test aşamasındaki yeni projelerimizi keşfedin.",
       count: "{n} oyun",
       meta: "{n} oyun · sayfa {page} / {total}",
       prev: "Önceki",
@@ -285,7 +285,7 @@ export const ui = {
     meta: {
       home: {
         title: "Quantum Mirage — akılda kalan oyunlar",
-        desc: "Quantum Mirage bağımsız bir oyun stüdyosu. Şu anda iki oyunu var: Buzlu Meyve Sebze Karoları ve Kedi Kafesi Sim."
+        desc: "Quantum Mirage oyunlarını keşfedin: Sıcak Pati: Kedili Kafem, Buzlu Meyve Sebze Karoları ve Kedi Kafesi Sim."
       },
       games: {
         title: "Katalog — Quantum Mirage",

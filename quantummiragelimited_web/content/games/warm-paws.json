@@ -1,0 +1,16 @@
+{
+  "id": "warm-paws",
+  "order": 0,
+  "title": "Warm Paws: Cozy Cat Cafe Game",
+  "title_zh": "暖爪小馆",
+  "title_tr": "Sıcak Pati: Kedili Kafem",
+  "platforms": ["Android"],
+  "genre_zh": "模拟经营 · 内部测试中",
+  "genre_en": "Cafe simulation · Internal testing",
+  "genre_tr": "Kafe simülasyonu · Dahili test",
+  "blurb_zh": "当上猫老大，和伙伴们一起开餐厅。帮小猫脱困，招呼熟客，再给窗边添个猫窝。",
+  "blurb_en": "Rescue cats, run a cozy cafe, and put your feline pals in charge of lunch.",
+  "blurb_tr": "Kedileri kurtar, onlarla kafe işlet ve her birine sıcak bir yuva kur.",
+  "cover": "warm-paws.png",
+  "privacy": "warm-paws-privacy.html"
+}

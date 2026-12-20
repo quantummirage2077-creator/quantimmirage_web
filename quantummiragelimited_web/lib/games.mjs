@@ -41,6 +41,13 @@ function normalize(raw, file) {
     source: `content/games/${file}`,
     id: clean(raw.id),
     title: text(raw.title),
+    // 保留旧作品的通用标题，新作按官网语言显示商店名称。
+    titles: {
+      zh: text(raw.title_zh, text(raw.title)),
+      en: text(raw.title_en, text(raw.title)),
+      tr: text(raw.title_tr, text(raw.title))
+    },
+    privacy: /^[a-z0-9-]+\.html$/.test(raw.privacy) ? raw.privacy : "",
     year: Number.isFinite(Number(raw.year)) ? Number(raw.year) : 0,
     order: Number.isFinite(Number(raw.order)) ? Number(raw.order) : 999,
     genre: {

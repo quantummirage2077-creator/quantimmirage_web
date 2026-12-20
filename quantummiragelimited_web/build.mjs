@@ -228,9 +228,8 @@ function footer({ locale, pageKey }) {
 
 /* ------------------------------------------------------------------ pages */
 
-function homePage(locale) {
-  const t = ui[locale];
-  const featured = games[0];
+// 首页沿用原推荐版式，新增游戏后仍展示原来的精选作品。
+function gameFeature(featured, locale, kicker, cta) {
   const featureMeta = [
     featured.year > 0 ? String(featured.year) : "",
     featured.genre[locale],
@@ -238,6 +237,24 @@ function homePage(locale) {
   ]
     .filter((part) => part && part !== "—")
     .join(" · ");
+  return `      <article class="feature" data-reveal>
+        <div class="feature__frame">
+          <div class="cover cover--${featured.art.pattern}" style="--c1:${featured.art.c1};--c2:${featured.art.c2}">
+            ${coverInner(featured)}
+          </div>
+        </div>
+        <div class="feature__body">
+          <p class="kicker">${esc(kicker)}</p>
+          <h2 class="feature__title">${esc(featured.titles[locale])}</h2>
+          ${featureMeta ? `<p class="feature__meta">${featureMeta}</p>` : ""}
+          ${featured.blurb[locale] ? `<p class="feature__lead">${esc(featured.blurb[locale])}</p>` : ""}
+          <a class="btn btn--ghost" href="games.html#game-${esc(featured.id)}">${esc(cta)} <span aria-hidden="true">→</span></a>
+        </div>
+      </article>`;
+}
+
+function homePage(locale) {
+  const t = ui[locale];
   const body = `  <main id="main">
     <section class="hero">
       <div class="hero__glow" aria-hidden="true"></div>
@@ -252,20 +269,7 @@ function homePage(locale) {
     </section>
 
     <section class="section wrap">
-      <article class="feature" data-reveal>
-        <div class="feature__frame">
-          <div class="cover cover--${featured.art.pattern}" style="--c1:${featured.art.c1};--c2:${featured.art.c2}">
-            ${coverInner(featured)}
-          </div>
-        </div>
-        <div class="feature__body">
-          <p class="kicker">${esc(t.featured.kicker)}</p>
-          <h2 class="feature__title">${esc(featured.title)}</h2>
-          ${featureMeta ? `<p class="feature__meta">${featureMeta}</p>` : ""}
-          ${featured.blurb[locale] ? `<p class="feature__lead">${esc(featured.blurb[locale])}</p>` : ""}
-          <a class="btn btn--ghost" href="games.html">${esc(t.featured.cta)} <span aria-hidden="true">→</span></a>
-        </div>
-      </article>
+      ${games.slice(0, 2).map((game, i) => gameFeature(game, locale, i ? t.featured.more : t.featured.kicker, t.featured.cta)).join("\n")}
     </section>
 
     <section class="wrap">
@@ -300,9 +304,10 @@ function gamesPage(locale, pageNumber) {
             </div>
           </div>
           <div class="card__body">
-            <h3 class="card__title">${esc(g.title)}</h3>
+            <h3 class="card__title">${esc(g.titles[locale])}</h3>
             ${meta ? `<p class="card__meta">${meta}</p>` : ""}
             ${g.blurb[locale] ? `<p class="card__blurb">${esc(g.blurb[locale])}</p>` : ""}
+            ${g.privacy ? `<a class="card__privacy" href="../${esc(g.privacy)}#${locale}">${esc(t.nav.privacy)}</a>` : ""}
           </div>
         </article>`;
       }
@@ -466,7 +471,7 @@ function redirectPage() {
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Neon Anvil Studio</title>
+  <title>Quantum Mirage Limited</title>
   <meta name="robots" content="noindex">
   <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
   <style>
@@ -491,7 +496,7 @@ function redirectPage() {
   </script>
 </head>
 <body>
-  <p>Neon Anvil Studio — <a href="en/index.html">Enter</a></p>
+  <p>Quantum Mirage Limited — <a href="en/index.html">Enter</a></p>
 </body>
 </html>
 `;
