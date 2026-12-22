@@ -381,6 +381,8 @@ function gamesPage(locale, pageNumber) {
 function legalPage(locale, kind) {
   const t = ui[locale];
   const doc = legal[locale].docs[kind];
+  // 官网条款与通用隐私页共用游戏专属入口。保留原章节编号及外部书签。
+  const gameNotice = doc.warmPaws;
 
   const toc = doc.sections
     .map((s, i) => `<li><a href="#s${i + 1}">${esc(s.h)}</a></li>`)
@@ -420,6 +422,12 @@ function legalPage(locale, kind) {
     legal[locale].updated
   )}</p>
         <p class="legal__intro">${esc(doc.intro)}</p>
+        ${gameNotice ? `<section class="legal__section" id="warm-paws">
+          <h2>${esc(gameNotice.title)}</h2>
+          <p>${esc(gameNotice.summary)}</p>
+          ${gameNotice.terms ? `<p>${esc(gameNotice.terms)}</p>` : ""}
+          <p><a style="color:var(--acid);text-decoration:underline" href="../warm-paws-privacy.html#${locale}-tiktok">${esc(gameNotice.label)}</a></p>
+        </section>` : ""}
 
         ${sections}
 
