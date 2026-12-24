@@ -3,7 +3,7 @@
 // Editorial intent (this is what store reviewers look at):
 //   - controller  : Quantum Mirage Limited, incorporated in Hong Kong SAR
 //   - users       : Türkiye first (Turkish store listing), plus international
-//   - distribution: Apple App Store / Google Play / TikTok Mini Games (pre-launch)
+//   - distribution: Apple App Store / Google Play / TikTok Mini Games (invited preview)
 //   - data law    : KVKK 6698 for users in Türkiye, PDPO (Cap. 486) for the
 //                   Hong Kong entity, GDPR where it applies
 //   - terms       : Hong Kong law, without limiting mandatory consumer rights
@@ -12,15 +12,15 @@
 
 export const legal = {
   zh: {
-    updated: "2026 年 12 月 23 日",
+    updated: "2026 年 12 月 24 日",
     docs: {
       privacy: {
         title: "隐私政策",
         intro:
-          "本政策说明在香港特别行政区注册的 Quantum Mirage Limited 如何处理《Buzlu Meyve Sebze Karoları》《Kedi Kafesi Sim》和本网站涉及的个人数据。《暖爪小馆》安卓版和筹备中的 TikTok 小游戏版适用下方链接中的专属隐私说明。",
+          "本政策说明在香港特别行政区注册的 Quantum Mirage Limited 如何处理《Buzlu Meyve Sebze Karoları》《Kedi Kafesi Sim》和本网站涉及的个人数据。《暖爪小馆》安卓版和限受邀用户测试的 TikTok 小游戏版适用下方链接中的专属隐私说明。",
         warmPaws: {
           title: "《暖爪小馆》TikTok 小游戏版（Sıcak Pati: Kedili Kafem）",
-          summary: "TikTok 小游戏版正在筹备，尚未向玩家开放，也未开放测试。Quantum Mirage Limited 尚未通过该版本收集玩家数据。",
+          summary: "《暖爪小馆》TikTok 小游戏版仅向受邀测试账号开放，尚未公开上线。测试版不提供应用内购买。",
           label: "查看《暖爪小馆》隐私政策与数据删除方式"
         },
         sections: [
@@ -111,8 +111,8 @@ export const legal = {
           "本条款适用于你使用本网站和《Buzlu Meyve Sebze Karoları》《Kedi Kafesi Sim》《暖爪小馆》（Sıcak Pati: Kedili Kafem）的行为。下载、安装或使用游戏，即表示你同意与在香港特别行政区注册的 Quantum Mirage Limited 订立本条款。",
         warmPaws: {
           title: "《暖爪小馆》TikTok 小游戏版（Sıcak Pati: Kedili Kafem）",
-          summary: "TikTok 小游戏版正在筹备，尚未向玩家开放，也未开放测试。Quantum Mirage Limited 尚未通过该版本收集玩家数据。",
-          terms: "开放后，本条款适用于我们在游戏内提供的服务。使用 TikTok 平台时还应遵守 TikTok 的条款。目前不提供将安卓存档或 Google Play 购买记录自动转入 TikTok 的功能。下文关于购买和退款的条款仅适用于所用版本实际出售的商品。",
+          summary: "《暖爪小馆》TikTok 小游戏版仅向受邀测试账号开放，尚未公开上线。测试版不提供应用内购买。",
+          terms: "本条款适用于测试期间的游戏内服务。使用 TikTok 平台时还应遵守 TikTok 的条款。测试进度和奖励不保证保留至公开版本，安卓存档和 Google Play 购买权益不会自动转入。",
           label: "查看《暖爪小馆》隐私政策与数据删除方式"
         },
         sections: [
@@ -196,15 +196,15 @@ export const legal = {
   },
 
   en: {
-    updated: "23 December 2026",
+    updated: "24 December 2026",
     docs: {
       privacy: {
         title: "Privacy Policy",
         intro:
-          "This policy explains how Quantum Mirage Limited, incorporated in Hong Kong SAR, handles personal data for Buzlu Meyve Sebze Karoları, Kedi Kafesi Sim and this website. For Warm Paws: Cozy Cat Cafe Game, see the game-specific notice below. It covers the Android version and the planned TikTok mini game, Sıcak Pati: Kedili Kafem.",
+          "This policy explains how Quantum Mirage Limited, incorporated in Hong Kong SAR, handles personal data for Buzlu Meyve Sebze Karoları, Kedi Kafesi Sim and this website. For Warm Paws: Cozy Cat Cafe Game, see the game-specific notice below. It covers the Android version and the invitation-only TikTok mini game, Sıcak Pati: Kedili Kafem.",
         warmPaws: {
           title: "Warm Paws on TikTok (Sıcak Pati: Kedili Kafem)",
-          summary: "The TikTok mini game is in development. It is not open to players or testers. Quantum Mirage Limited has collected no player data through this version.",
+          summary: "The TikTok mini game is available only to invited testers. It has not launched publicly. In-app purchases are disabled.",
           label: "Warm Paws privacy and data deletion"
         },
         sections: [
@@ -293,8 +293,8 @@ export const legal = {
           "These terms govern your use of this website and the games Buzlu Meyve Sebze Karoları, Kedi Kafesi Sim and Warm Paws: Cozy Cat Cafe Game (Sıcak Pati: Kedili Kafem). By downloading, installing or using a game, you accept these terms with Quantum Mirage Limited, incorporated in Hong Kong SAR.",
         warmPaws: {
           title: "Warm Paws on TikTok (Sıcak Pati: Kedili Kafem)",
-          summary: "The TikTok mini game is in development. It is not open to players or testers. Quantum Mirage Limited has collected no player data through this version.",
-          terms: "When the game becomes available, these terms will apply to our in-game services. TikTok’s terms govern your use of its platform. We do not offer automatic transfers of Android saves or Google Play purchases to TikTok. The purchase and refund terms below apply only to items offered for sale in the version you use.",
+          summary: "The TikTok mini game is available only to invited testers. It has not launched publicly. In-app purchases are disabled.",
+          terms: "These terms apply to in-game services during testing. TikTok’s terms govern your use of its platform. Test progress and rewards may not carry over to the public release. Android saves and Google Play purchases do not transfer automatically.",
           label: "Warm Paws privacy and data deletion"
         },
         sections: [
@@ -378,15 +378,15 @@ export const legal = {
   },
 
   tr: {
-    updated: "23 Aralık 2026",
+    updated: "24 Aralık 2026",
     docs: {
       privacy: {
         title: "Gizlilik Politikası",
         intro:
-          "Bu politika, Hong Kong Özel İdari Bölgesi’nde kurulu Quantum Mirage Limited’in Buzlu Meyve Sebze Karoları, Kedi Kafesi Sim ve bu site kapsamında kişisel verilerinizi nasıl işlediğini açıklar. Sıcak Pati: Kedili Kafem’in Android sürümü ve hazırlık aşamasındaki TikTok mini oyunu için aşağıdaki oyuna özel gizlilik bildirimini okuyun.",
+          "Bu politika, Hong Kong Özel İdari Bölgesi’nde kurulu Quantum Mirage Limited’in Buzlu Meyve Sebze Karoları, Kedi Kafesi Sim ve bu site kapsamında kişisel verilerinizi nasıl işlediğini açıklar. Sıcak Pati: Kedili Kafem’in Android sürümü ve yalnızca davetli kullanıcıların test edebildiği TikTok mini oyunu için aşağıdaki oyuna özel gizlilik bildirimini okuyun.",
         warmPaws: {
           title: "Sıcak Pati: Kedili Kafem • TikTok mini oyunu",
-          summary: "TikTok mini oyunu hazırlık aşamasındadır. Henüz oyunculara veya test kullanıcılarına açılmadı. Quantum Mirage Limited bu sürüm aracılığıyla oyuncu verisi toplamadı.",
+          summary: "TikTok mini oyunu henüz herkese açık değildir. Yalnızca davetli kullanıcılar oyunu test edebilir. Test sürümünde uygulama içi satın alımlar kapalıdır.",
           label: "Sıcak Pati: Kedili Kafem için gizlilik ve veri silme bilgileri"
         },
         sections: [
@@ -475,8 +475,8 @@ export const legal = {
           "Bu koşullar, Hong Kong Özel İdari Bölgesi’nde kurulu Quantum Mirage Limited ile aranızdaki ilişkiyi düzenler. Buzlu Meyve Sebze Karoları, Kedi Kafesi Sim, Sıcak Pati: Kedili Kafem ve bu site için geçerlidir. Bir oyunu indirerek, kurarak veya kullanarak bu koşulları kabul edersiniz.",
         warmPaws: {
           title: "Sıcak Pati: Kedili Kafem • TikTok mini oyunu",
-          summary: "TikTok mini oyunu hazırlık aşamasındadır. Henüz oyunculara veya test kullanıcılarına açılmadı. Quantum Mirage Limited bu sürüm aracılığıyla oyuncu verisi toplamadı.",
-          terms: "Oyun erişime açıldığında bu koşullar oyun içindeki hizmetlerimiz için, TikTok’un koşulları ise platformu kullanımınız için geçerli olacaktır. Android kayıtlarınız ve Google Play satın alımlarınız için TikTok’a otomatik aktarım sunmuyoruz. Aşağıdaki satın alma ve iade hükümleri yalnızca ilgili sürümde satışa sunulan ürünler için geçerlidir.",
+          summary: "TikTok mini oyunu henüz herkese açık değildir. Yalnızca davetli kullanıcılar oyunu test edebilir. Test sürümünde uygulama içi satın alımlar kapalıdır.",
+          terms: "Bu koşullar test süresince oyun içi hizmetlerimiz için geçerlidir. Platformu kullanırken TikTok’un koşulları geçerlidir. Testteki ilerlemeniz ve ödülleriniz herkese açık sürüme aktarılmayabilir. Android kayıtlarınız ve Google Play satın alımlarınız otomatik olarak aktarılmaz.",
           label: "Sıcak Pati: Kedili Kafem için gizlilik ve veri silme bilgileri"
         },
         sections: [
