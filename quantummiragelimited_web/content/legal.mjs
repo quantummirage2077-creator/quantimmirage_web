@@ -3,7 +3,7 @@
 // Editorial intent (this is what store reviewers look at):
 //   - controller  : Quantum Mirage Limited, incorporated in Hong Kong SAR
 //   - users       : Türkiye first (Turkish store listing), plus international
-//   - distribution: Apple App Store / Google Play / TikTok Mini Games (invited preview)
+//   - distribution: Apple App Store / Google Play / TikTok Mini Games
 //   - data law    : KVKK 6698 for users in Türkiye, PDPO (Cap. 486) for the
 //                   Hong Kong entity, GDPR where it applies
 //   - terms       : Hong Kong law, without limiting mandatory consumer rights
@@ -17,10 +17,10 @@ export const legal = {
       privacy: {
         title: "隐私政策",
         intro:
-          "本政策说明在香港特别行政区注册的 Quantum Mirage Limited 如何处理《Buzlu Meyve Sebze Karoları》《Kedi Kafesi Sim》和本网站涉及的个人数据。《暖爪小馆》安卓版和限受邀用户测试的 TikTok 小游戏版适用下方链接中的专属隐私说明。",
+          "本政策说明在香港特别行政区注册的 Quantum Mirage Limited 如何处理《Buzlu Meyve Sebze Karoları》《Kedi Kafesi Sim》和本网站涉及的个人数据。《暖爪小馆》安卓版和TikTok 小游戏版适用下方链接中的专属隐私说明。",
         warmPaws: {
           title: "《暖爪小馆》TikTok 小游戏版（Sıcak Pati: Kedili Kafem）",
-          summary: "《暖爪小馆》TikTok 小游戏版仅向受邀测试账号开放，尚未公开上线。测试版不提供应用内购买。",
+          summary: "本说明涵盖预览版和正式服务（开放时）。本小游戏无内购。预览资格和部分功能可能仅向受邀账号开放。",
           label: "查看《暖爪小馆》隐私政策与数据删除方式"
         },
         sections: [
@@ -111,8 +111,8 @@ export const legal = {
           "本条款适用于你使用本网站和《Buzlu Meyve Sebze Karoları》《Kedi Kafesi Sim》《暖爪小馆》（Sıcak Pati: Kedili Kafem）的行为。下载、安装或使用游戏，即表示你同意与在香港特别行政区注册的 Quantum Mirage Limited 订立本条款。",
         warmPaws: {
           title: "《暖爪小馆》TikTok 小游戏版（Sıcak Pati: Kedili Kafem）",
-          summary: "《暖爪小馆》TikTok 小游戏版仅向受邀测试账号开放，尚未公开上线。测试版不提供应用内购买。",
-          terms: "本条款适用于测试期间的游戏内服务。使用 TikTok 平台时还应遵守 TikTok 的条款。测试进度和奖励不保证保留至公开版本，安卓存档和 Google Play 购买权益不会自动转入。",
+          summary: "本说明涵盖预览版和正式服务（开放时）。本小游戏无内购。预览资格和部分功能可能仅向受邀账号开放。",
+          terms: "如与通用条款冲突，本节优先适用于《暖爪小馆》TikTok 小游戏。使用 TikTok 还须遵守平台条款。登录后，进度可同步至同一游戏账号的云档。版本冲突时可能暂停同步，以免覆盖进度。清除设备数据不会删除服务器记录，删除请联系客服。预览进度和奖励不保证保留至正式版，安卓版存档与购买权益不会自动转入。其他版本的购买和退款条款不适用于本小游戏。观看激励广告由你选择，须完整观看并通过资格和额度核对才能领奖。回访活动开放时，符合条件的玩家通过侧边栏和桌面快捷方式完成相应任务，每个账号每项限领一次，每次 300 金币。",
           label: "查看《暖爪小馆》隐私政策与数据删除方式"
         },
         sections: [
@@ -143,7 +143,7 @@ export const legal = {
           {
             h: "购买、虚拟道具与退款",
             p: [
-              "虚拟货币与道具通过 Apple App Store、Google Play 或 TikTok 等平台销售，仅授予有限的使用许可，不具有现金价值，不可转让。通过某平台完成的购买，其结算与退款适用该平台的规则。",
+              "《暖爪小馆》TikTok 小游戏不适用本条。其他版本的虚拟货币与道具通过 Apple App Store、Google Play 或 TikTok 等平台销售，仅授予有限的使用许可，不具有现金价值，不可转让。通过某平台完成的购买，其结算与退款适用该平台的规则。",
               "若你位于土耳其，作为消费者你享有第 6502 号《消费者保护法》规定的强制权利；对已即时交付的数字内容，撤回权可能不适用，具体以商店政策与法律为准。"
             ]
           },
@@ -201,10 +201,10 @@ export const legal = {
       privacy: {
         title: "Privacy Policy",
         intro:
-          "This policy explains how Quantum Mirage Limited, incorporated in Hong Kong SAR, handles personal data for Buzlu Meyve Sebze Karoları, Kedi Kafesi Sim and this website. For Warm Paws: Cozy Cat Cafe Game, see the game-specific notice below. It covers the Android version and the invitation-only TikTok mini game, Sıcak Pati: Kedili Kafem.",
+          "This policy explains how Quantum Mirage Limited, incorporated in Hong Kong SAR, handles personal data for Buzlu Meyve Sebze Karoları, Kedi Kafesi Sim and this website. For Warm Paws: Cozy Cat Cafe Game, see the game-specific notice below. It covers the Android version and the TikTok mini game, Sıcak Pati: Kedili Kafem.",
         warmPaws: {
           title: "Warm Paws on TikTok (Sıcak Pati: Kedili Kafem)",
-          summary: "The TikTok mini game is available only to invited testers. It has not launched publicly. In-app purchases are disabled.",
+          summary: "This section covers the preview and, when available, general release. There are no in-game purchases. Preview access and some features may be invitation-only.",
           label: "Warm Paws privacy and data deletion"
         },
         sections: [
@@ -293,8 +293,8 @@ export const legal = {
           "These terms govern your use of this website and the games Buzlu Meyve Sebze Karoları, Kedi Kafesi Sim and Warm Paws: Cozy Cat Cafe Game (Sıcak Pati: Kedili Kafem). By downloading, installing or using a game, you accept these terms with Quantum Mirage Limited, incorporated in Hong Kong SAR.",
         warmPaws: {
           title: "Warm Paws on TikTok (Sıcak Pati: Kedili Kafem)",
-          summary: "The TikTok mini game is available only to invited testers. It has not launched publicly. In-app purchases are disabled.",
-          terms: "These terms apply to in-game services during testing. TikTok’s terms govern your use of its platform. Test progress and rewards may not carry over to the public release. Android saves and Google Play purchases do not transfer automatically.",
+          summary: "This section covers the preview and, when available, general release. There are no in-game purchases. Preview access and some features may be invitation-only.",
+          terms: "For Warm Paws on TikTok, this section takes precedence over conflicting general terms. TikTok’s terms also govern your use of its platform. After sign-in, progress can sync with the cloud save for the same game account. Sync may pause if versions conflict to avoid overwriting progress. Clearing local data leaves server records intact. Contact support to request deletion. Preview progress and rewards may not carry over to release. Android saves and purchases do not transfer automatically. Purchase and refund terms for other versions do not apply. Rewarded ads are optional. Rewards require a completed view, eligibility and remaining allowance. When revisit tasks are available, eligible players can earn 300 coins once per account for each task completed via the sidebar or home screen shortcut.",
           label: "Warm Paws privacy and data deletion"
         },
         sections: [
@@ -325,7 +325,7 @@ export const legal = {
           {
             h: "Purchases, virtual items and refunds",
             p: [
-              "Virtual currency and items are sold through the Apple App Store, Google Play, TikTok or similar platforms. They grant a limited licence to use them, have no cash value and are not transferable. For purchases made on a platform, settlement and refunds follow that platform's rules.",
+              "This clause excludes Warm Paws on TikTok. In other versions, virtual currency and items are sold through the Apple App Store, Google Play, TikTok or similar platforms. They grant a limited licence to use them, have no cash value and are not transferable. For purchases made on a platform, settlement and refunds follow that platform's rules.",
               "If you are in Türkiye, you keep the mandatory rights granted to consumers by Law No. 6502 on Consumer Protection; for digital content supplied immediately, the right of withdrawal may not apply, as determined by the store policy and applicable law."
             ]
           },
@@ -383,10 +383,10 @@ export const legal = {
       privacy: {
         title: "Gizlilik Politikası",
         intro:
-          "Bu politika, Hong Kong Özel İdari Bölgesi’nde kurulu Quantum Mirage Limited’in Buzlu Meyve Sebze Karoları, Kedi Kafesi Sim ve bu site kapsamında kişisel verilerinizi nasıl işlediğini açıklar. Sıcak Pati: Kedili Kafem’in Android sürümü ve yalnızca davetli kullanıcıların test edebildiği TikTok mini oyunu için aşağıdaki oyuna özel gizlilik bildirimini okuyun.",
+          "Bu politika, Hong Kong Özel İdari Bölgesi’nde kurulu Quantum Mirage Limited’in Buzlu Meyve Sebze Karoları, Kedi Kafesi Sim ve bu site kapsamında kişisel verilerinizi nasıl işlediğini açıklar. Sıcak Pati: Kedili Kafem’in Android sürümü ve TikTok mini oyunu için aşağıdaki oyuna özel gizlilik bildirimini okuyun.",
         warmPaws: {
           title: "Sıcak Pati: Kedili Kafem • TikTok mini oyunu",
-          summary: "TikTok mini oyunu henüz herkese açık değildir. Yalnızca davetli kullanıcılar oyunu test edebilir. Test sürümünde uygulama içi satın alımlar kapalıdır.",
+          summary: "Bu bölüm ön izleme sürümünü ve kullanıma sunulduğunda genel sürümü kapsar. Oyun içi satın alma yoktur. Ön izleme ve bazı özellikler yalnızca davetli oyunculara açık olabilir.",
           label: "Sıcak Pati: Kedili Kafem için gizlilik ve veri silme bilgileri"
         },
         sections: [
@@ -475,8 +475,8 @@ export const legal = {
           "Bu koşullar, Hong Kong Özel İdari Bölgesi’nde kurulu Quantum Mirage Limited ile aranızdaki ilişkiyi düzenler. Buzlu Meyve Sebze Karoları, Kedi Kafesi Sim, Sıcak Pati: Kedili Kafem ve bu site için geçerlidir. Bir oyunu indirerek, kurarak veya kullanarak bu koşulları kabul edersiniz.",
         warmPaws: {
           title: "Sıcak Pati: Kedili Kafem • TikTok mini oyunu",
-          summary: "TikTok mini oyunu henüz herkese açık değildir. Yalnızca davetli kullanıcılar oyunu test edebilir. Test sürümünde uygulama içi satın alımlar kapalıdır.",
-          terms: "Bu koşullar test süresince oyun içi hizmetlerimiz için geçerlidir. Platformu kullanırken TikTok’un koşulları geçerlidir. Testteki ilerlemeniz ve ödülleriniz herkese açık sürüme aktarılmayabilir. Android kayıtlarınız ve Google Play satın alımlarınız otomatik olarak aktarılmaz.",
+          summary: "Bu bölüm ön izleme sürümünü ve kullanıma sunulduğunda genel sürümü kapsar. Oyun içi satın alma yoktur. Ön izleme ve bazı özellikler yalnızca davetli oyunculara açık olabilir.",
+          terms: "Sıcak Pati: Kedili Kafem adlı TikTok mini oyunu için genel koşullarla çelişki olması hâlinde bu bölüm esas alınır. Platformu kullanırken TikTok’un koşullarına da uymalısınız. Oturum açtığınızda ilerlemeniz aynı oyun hesabının bulut kaydıyla eşitlenebilir. Kayıt sürümleri çakışırsa ilerlemenizin üzerine yazılmasını önlemek için eşitleme duraklatılabilir. Cihazınızdaki verileri temizlemek sunucudaki kayıtları silmez. Silme talebiniz için destek ekibine başvurun. Ön izleme sürümündeki ilerleme ve ödüller genel sürüme aktarılmayabilir. Android kayıtları ve satın alımlar otomatik olarak aktarılmaz. Diğer sürümlerin satın alma ve iade koşulları bu oyunda geçerli değildir. Ödüllü reklam izlemek isteğe bağlıdır. Ödül için reklamı sonuna kadar izlemeniz, koşulları karşılamanız ve hakkınızın kalmış olması gerekir. Oyuna dönüş görevleri açıkken koşulları karşılayan oyuncular yan menü ve ana ekran kısayolu görevlerinin her birini tamamlayarak hesap başına birer kez 300 altın kazanabilir.",
           label: "Sıcak Pati: Kedili Kafem için gizlilik ve veri silme bilgileri"
         },
         sections: [
@@ -501,13 +501,13 @@ export const legal = {
           {
             h: "Hesaplar ve ilerleme",
             p: [
-              "Oyun ilerlemesi varsayılan olarak cihazınızda saklanır. Bulut kayıt sunarsak, hesabınız altındaki etkinliklerden ve giriş bilgilerinizin güvenliğinden siz sorumlu olursunuz. Cihaz değişikliği, kaldırma veya sistem sıfırlaması nedeniyle kaybolan yerel ilerlemeden sorumlu değiliz."
+              "Oyun ilerlemesi varsayılan olarak cihazınızda saklanır. Bulut kaydı sunarsak, hesabınız altındaki etkinliklerden ve giriş bilgilerinizin güvenliğinden siz sorumlu olursunuz. Cihaz değişikliği, kaldırma veya sistem sıfırlaması nedeniyle kaybolan yerel ilerlemeden sorumlu değiliz."
             ]
           },
           {
             h: "Satın alımlar, sanal eşyalar ve iadeler",
             p: [
-              "Sanal para ve eşyalar Apple App Store, Google Play, TikTok veya benzeri platformlar üzerinden satılır. Bunlar sınırlı bir kullanım lisansı sağlar, nakit değeri yoktur ve devredilemez. Bir platform üzerinden yapılan satın alımlarda mutabakat ve iade o platformun kurallarına tabidir.",
+              "Bu madde Sıcak Pati: Kedili Kafem adlı TikTok mini oyununa uygulanmaz. Diğer sürümlerde sanal para ve eşyalar Apple App Store, Google Play, TikTok veya benzeri platformlar üzerinden satılır. Bunlar sınırlı bir kullanım lisansı sağlar, nakit değeri yoktur ve devredilemez. Bir platform üzerinden yapılan satın alımlarda mutabakat ve iade o platformun kurallarına tabidir.",
               "Türkiye'deyseniz, 6502 sayılı Tüketicinin Korunması Hakkında Kanun'un size tanıdığı emredici haklara sahipsiniz; derhal ifa edilen dijital içeriklerde cayma hakkı, mağaza politikası ve yürürlükteki mevzuata göre uygulanmayabilir."
             ]
           },
